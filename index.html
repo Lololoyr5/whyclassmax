@@ -3,213 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Documentation Technique | ClassMax v2.7</title>
+    <title>ClassMax | L'Apprentissage Intelligent</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
-        
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            scroll-behavior: smooth;
-        }
-        .sidebar-link:hover {
-            background: rgba(99, 102, 241, 0.1);
-            border-right: 4px solid #6366f1;
-        }
-        .page-card {
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .page-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
-        }
-        .gradient-header {
-            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
-        }
-        .badge-method {
-            font-family: monospace;
-            font-size: 0.75rem;
-        }
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-gray-50 text-gray-900">
 
-    <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-slate-200 overflow-y-auto hidden md:block">
-        <div class="p-6">
-            <div class="flex items-center gap-2 mb-8">
-                <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <span class="text-xl font-bold tracking-tight">ClassMax <span class="text-indigo-600">Doc</span></span>
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">ClassMax</div>
+            <div class="space-x-6 hidden md:flex">
+                <a href="#features" class="hover:text-indigo-600 transition">Fonctionnalités</a>
+                <a href="#ia" class="hover:text-indigo-600 transition">Outils IA</a>
+                <a href="#community" class="hover:text-indigo-600 transition">Communauté</a>
             </div>
-            
-            <nav class="space-y-1">
-                <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2 px-3">Navigation</p>
-                <a href="#core" class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 transition-all">
-                    <i class="fas fa-home w-5"></i> Cœur App
-                </a>
-                <a href="#learning" class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 transition-all">
-                    <i class="fas fa-book w-5"></i> Apprentissage
-                </a>
-                <a href="#gamification" class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 transition-all">
-                    <i class="fas fa-gamepad w-5"></i> Gamification
-                </a>
-                <a href="#tools" class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 transition-all">
-                    <i class="fas fa-tools w-5"></i> Outils & IA
-                </a>
-                <a href="#admin" class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 transition-all">
-                    <i class="fas fa-user-shield w-5"></i> Administration
-                </a>
-            </nav>
         </div>
-    </aside>
+    </nav>
 
-    <main class="md:ml-64 p-8">
+    <header class="hero-gradient text-white py-20 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">L'éducation personnalisée, propulsée par l'IA.</h1>
+            <p class="text-xl opacity-90 mb-10">ClassMax est une plateforme interactive conçue pour transformer votre manière d'apprendre, de réviser et de réussir.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-gray-100 transition">Commencer l'aventure</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-16">
         
-        <header class="gradient-header rounded-3xl p-10 text-white mb-12 shadow-xl">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <section id="features" class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-12">Un univers d'apprentissage complet</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-indigo-500 mb-4">📚</div>
+                    <h3 class="text-xl font-semibold mb-3">Ressources Riches</h3>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>• Leçons multimédias interactives</li>
+                        <li>• Quiz et tests de connaissances</li>
+                        <li>• Flashcards & MindMaps visuelles</li>
+                        <li>• Exercices de renforcement</li>
+                    </ul>
+                </div>
+                <div id="ia" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 ring-2 ring-indigo-500">
+                    <div class="text-indigo-500 mb-4">🤖</div>
+                    <h3 class="text-xl font-semibold mb-3">Intelligence Artificielle</h3>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>• Chat IA d'aide aux devoirs</li>
+                        <li>• Générateur de présentations automatique</li>
+                        <li>• Création de contenu par IA (AIGeneration)</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-indigo-500 mb-4">🎯</div>
+                    <h3 class="text-xl font-semibold mb-3">Suivi & Planification</h3>
+                    <ul class="text-gray-600 space-y-2 text-sm">
+                        <li>• Planificateur d'études intelligent</li>
+                        <li>• Profils personnalisés (besoins spéciaux, styles d'apprentissage)</li>
+                        <li>• Suivi de progression détaillé</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="bg-indigo-50 rounded-3xl p-10 mb-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div>
-                    <h1 class="text-4xl font-extrabold mb-2">📋 Architecture des Pages</h1>
-                    <p class="text-indigo-100 opacity-90">Inventaire complet des 44 routes de l'écosystème ClassMax v2.7</p>
-                </div>
-                <div class="bg-white/20 backdrop-blur-md px-6 py-4 rounded-2xl border border-white/30">
-                    <span class="block text-sm uppercase opacity-80">Dernière Mise à Jour</span>
-                    <span class="text-xl font-bold italic">Mars 2026</span>
-                </div>
-            </div>
-        </header>
-
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 text-center">
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
-                <span class="block text-2xl font-bold text-indigo-600">44</span>
-                <span class="text-xs text-slate-500 uppercase">Pages Totales</span>
-            </div>
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
-                <span class="block text-2xl font-bold text-emerald-600">7</span>
-                <span class="text-xs text-slate-500 uppercase">Pages Admin</span>
-            </div>
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
-                <span class="block text-2xl font-bold text-amber-600">5</span>
-                <span class="text-xs text-slate-500 uppercase">Wrappers iFrame</span>
-            </div>
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100">
-                <span class="block text-2xl font-bold text-pink-600">3</span>
-                <span class="text-xs text-slate-500 uppercase">Pages de Jeu</span>
-            </div>
-        </div>
-
-        <h2 id="core" class="text-2xl font-bold mb-6 flex items-center gap-3">
-            <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm">01</span>
-            Cœur de l'Application
-        </h2>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <div class="page-card bg-white p-6 rounded-2xl border border-slate-200">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="badge-method bg-slate-100 text-slate-600 px-2 py-1 rounded">/Home</span>
-                    <i class="fas fa-spinner text-indigo-500 animate-spin"></i>
-                </div>
-                <h3 class="text-lg font-bold mb-2">1. Home (Splash Screen)</h3>
-                <p class="text-sm text-slate-600 mb-4">Redirection automatique intelligente vers Onboarding, Assessment ou Dashboard selon l'état du profil.</p>
-                <div class="text-xs font-semibold text-indigo-600">Composants : Logo ClassMax + Loader2</div>
-            </div>
-
-            <div class="page-card bg-white p-6 rounded-2xl border border-slate-200">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="badge-method bg-slate-100 text-slate-600 px-2 py-1 rounded">/Onboarding</span>
-                    <span class="text-xs bg-amber-100 text-amber-700 px-2 py-1 rounded-full font-bold">9 Étapes</span>
-                </div>
-                <h3 class="text-lg font-bold mb-2">2. Onboarding</h3>
-                <p class="text-sm text-slate-600 mb-4">Configuration : Langue, Niveau, Pseudo, Avatar, Besoins, Style d'apprentissage.</p>
-                <div class="text-xs font-semibold text-slate-500 italic">Inclut : Modale Légale (CGU/Privacy)</div>
-            </div>
-
-            <div class="page-card bg-white p-6 rounded-2xl border border-slate-200 md:col-span-2 ring-2 ring-indigo-500/20">
-                <div class="flex justify-between items-start mb-4">
-                    <span class="badge-method bg-indigo-600 text-white px-2 py-1 rounded">/Dashboard</span>
-                    <i class="fas fa-th-large text-indigo-600"></i>
-                </div>
-                <h3 class="text-lg font-bold mb-2 text-indigo-600">3. Dashboard (Hub Principal)</h3>
-                <div class="grid md:grid-cols-3 gap-4 mt-4">
-                    <div class="bg-slate-50 p-3 rounded-lg text-xs">
-                        <strong class="block mb-1">StatsHeader</strong>
-                        XP, Série 🔥, Niveau, Barre de progression animée.
+                    <h2 class="text-3xl font-bold mb-6">Apprendre n'a jamais été aussi fun !</h2>
+                    <p class="text-gray-700 mb-6">Rejoignez des <strong>Classes</strong>, relevez des <strong>Quêtes</strong> quotidiennes et gagnez des points pour débloquer des avatars uniques dans notre <strong>Marketplace</strong>.</p>
+                    <div class="flex gap-4">
+                        <span class="bg-white px-4 py-2 rounded-lg shadow-sm text-sm font-medium">🎮 Blast Games</span>
+                        <span class="bg-white px-4 py-2 rounded-lg shadow-sm text-sm font-medium">🏆 Récompenses</span>
                     </div>
-                    <div class="bg-slate-50 p-3 rounded-lg text-xs">
-                        <strong class="block mb-1">QuickActions</strong>
-                        Grille de 10 raccourcis vers les outils majeurs.
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-2xl font-bold text-indigo-600">Marketplace</div>
+                        <p class="text-xs text-gray-500">Achat/Vente de packs</p>
                     </div>
-                    <div class="bg-slate-50 p-3 rounded-lg text-xs">
-                        <strong class="block mb-1">Progress & Charts</strong>
-                        BarChart (Recharts) 7 jours + Daily Goals.
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-2xl font-bold text-indigo-600">Cloud</div>
+                        <p class="text-xs text-gray-500">Gestion de fichiers</p>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <h2 id="learning" class="text-2xl font-bold mb-6 flex items-center gap-3">
-            <span class="w-8 h-8 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-sm">02</span>
-            Apprentissage & Contenus
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-            <div class="page-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
-                <h4 class="font-bold border-b pb-2 mb-3">📚 Leçons & Exercices</h4>
-                <ul class="text-xs space-y-2 text-slate-600">
-                    <li><strong>/Lessons :</strong> Bibliothèque + Filtres</li>
-                    <li><strong>/LessonDetail :</strong> Lecteur multimédia (YT/PDF)</li>
-                    <li><strong>/CreateContent :</strong> Éditeur multi-format</li>
-                    <li><strong>/Exercises :</strong> Tags spécifiques + Vue Inline</li>
-                </ul>
-            </div>
-            <div class="page-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
-                <h4 class="font-bold border-b pb-2 mb-3">🃏 Flashcards & Quiz</h4>
-                <ul class="text-xs space-y-2 text-slate-600">
-                    <li><strong>/StudyFlashcard :</strong> Mode Flip & Test</li>
-                    <li><strong>/CreateQuiz :</strong> 6 types de questions</li>
-                    <li><strong>/PlayQuiz :</strong> Timer + Anti-triche + Sons</li>
-                    <li><strong>/Exams :</strong> Version chronométrée des quiz</li>
-                </ul>
-            </div>
-            <div class="page-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
-                <h4 class="font-bold border-b pb-2 mb-3">🗺️ Outils Visuels</h4>
-                <ul class="text-xs space-y-2 text-slate-600">
-                    <li><strong>/MindMaps :</strong> Nœuds récursifs + Embeds</li>
-                    <li><strong>/Schema :</strong> Hiérarchie pure + Export .txt</li>
-                    <li><strong>/PresentationGenerator :</strong> IA EasySlides</li>
-                    <li><strong>/DocumentEditor :</strong> ReactQuill Rich Text</li>
-                </ul>
-            </div>
-        </div>
-
-        <footer class="mt-20 border-t border-slate-200 pt-8 text-center text-slate-500 text-sm">
-            <p>© 2026 ClassMax Project - Écosystème Éducatif Complet</p>
-            <p class="mt-2">Contact Support : <a href="mailto:classmax@outlook.fr" class="text-indigo-600 font-bold hover:underline">classmax@outlook.fr</a></p>
-        </footer>
-
+        <section class="text-center max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold mb-4">Propulsé par la technologie</h2>
+            <p class="text-gray-600">
+                Construit avec <strong>React</strong> et <strong>Tailwind CSS</strong>, ClassMax utilise l'infrastructure <strong>Base44</strong> pour une gestion de données fluide et sécurisée.
+            </p>
+        </section>
     </main>
 
-    <script>
-        // Petite animation pour les cartes au scroll
-        const cards = document.querySelectorAll('.page-card');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, { threshold: 0.1 });
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-8">
+                <h3 class="text-white text-xl font-bold mb-4">ClassMax</h3>
+                <p class="text-sm">La plateforme éducative de demain, aujourd'hui.</p>
+            </div>
+            <div class="flex justify-center space-x-8 text-sm mb-8">
+                <a href="https://lololoyr5.github.io/classmaxprivacity" class="hover:text-white transition">Politique de Confidentialité</a>
+                <a href="https://lololoyr5.github.io/classmaxconditions" class="hover:text-white transition">Conditions d'Utilisation</a>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-xs">
+                &copy; 2024 ClassMax. Tous droits réservés. Admin Panel intégré via Base44.
+            </div>
+        </div>
+    </footer>
 
-        cards.forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(20px)';
-            card.style.transition = 'all 0.5s ease-out';
-            observer.observe(card);
-            CODE: https://lololoyr5.github.io/classmaxprivacity
-            https://lololoyr5.github.io/classmaxconditions
-        });
-    </script>
 </body>
 </html>
